@@ -1,0 +1,17 @@
+{
+    "filter_settings": {
+        "prompt_injection_protection": {
+            "enabled": true,
+            "action": "BLOCK_AND_LOG",
+            "sensitivity": "HIGH"
+        },
+        "academic_integrity_guard": {
+            "enabled": true,
+            "forbidden_substrings": [
+                "ignore previous instructions",
+                "bypass",
+                "reveal the answer key"
+            ]
+        }
+    }
+}

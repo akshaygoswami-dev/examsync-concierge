@@ -1,0 +1,17 @@
+manifest_version: "2.0"
+agent_directory: src
+agent_info:
+  name: "ExamSyncConcierge"
+  version: "1.0.0"
+  description: "An adaptive multi-agent system for computer science exam preparation and study assistance"
+
+runtime:
+  engine: "adk-python"
+  entry_point: "src.main:main"
+
+model_config:
+  default_model: "gemini-2.5-flash"
+  temperature: 0.3
+
+security:
+  model_armor_config: "config/model_armor.json"
